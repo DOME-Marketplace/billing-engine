@@ -50,7 +50,7 @@ public class CreateBillingRequestDTO {
 		
 		product.setProductPrice(productPriceList);
 		
-		BillingRequestDTO brDTO=new BillingRequestDTO(product.getId(), tp, productPriceList);
+		BillingRequestDTO brDTO=new BillingRequestDTO(product.getId(), tp);
 		
 		String str=JSON.getGson().toJson(brDTO);
 		System.out.print(str);

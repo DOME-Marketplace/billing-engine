@@ -2,6 +2,10 @@
 
 **Release Notes** of the *Billing Engine* software:
 
+### <code>2.0.9</code> :calendar: 30/11/2026
+**Improvements**
+* Enhanced JSON serialization by adding support for Gson @SerializedName annotations in Jackson ObjectMapper.
+
 ### <code>2.0.8</code> :calendar: 05/11/2026
 **BugFixing**
 * Solved *bug fix* to avoid validation errors if a bundled `ProductOfferingPrice` contains a list of of prodSpecCharValueUse entries

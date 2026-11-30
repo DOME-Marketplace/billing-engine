@@ -42,7 +42,7 @@ public class TMForumEntityUtils {
 		appliedCustomerBillingRate.setDate(billCycle.getBillDate());
 
 		// Set appliedCustomerBillingRate.description
-		appliedCustomerBillingRate.setDescription(String.format("Bill for Product '%s' in billingPeriod [{%s}-{%s}]", product.getId(),
+		appliedCustomerBillingRate.setDescription(String.format("Bill for Product '%s' in billingPeriod [{%s}-{%s})", product.getId(),
 				billCycle.getBillingPeriod().getStartDateTime().format(DateTimeFormatter.ofPattern("yyyy-MM-dd")),
 				billCycle.getBillingPeriod().getEndDateTime().format(DateTimeFormatter.ofPattern("yyyy-MM-dd"))));
 		
